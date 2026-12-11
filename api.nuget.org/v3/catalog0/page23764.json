@@ -1,11 +1,3387 @@
 {
   "@id": "https://api.nuget.org/v3/catalog0/page23764.json",
   "@type": "CatalogPage",
-  "commitId": "b0da1eff-2a4d-468d-a629-4ce60e93c80f",
-  "commitTimeStamp": "2026-12-10T13:56:08.0031853Z",
-  "count": 2321,
+  "commitId": "37b7a60c-d662-4ed0-8083-249471462e94",
+  "commitTimeStamp": "2026-12-10T14:23:33.3706959Z",
+  "count": 2743,
   "parent": "https://api.nuget.org/v3/catalog0/index.json",
   "items": [
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.23.33/funfair.buildversion.detection.6.2.20.2612-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "37b7a60c-d662-4ed0-8083-249471462e94",
+      "commitTimeStamp": "2026-12-10T14:23:33.3706959Z",
+      "nuget:id": "FunFair.BuildVersion.Detection",
+      "nuget:version": "6.2.20.2612-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.23.33/giraffty.types.0.8.4.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "37b7a60c-d662-4ed0-8083-249471462e94",
+      "commitTimeStamp": "2026-12-10T14:23:33.3706959Z",
+      "nuget:id": "Giraffty.Types",
+      "nuget:version": "0.8.4"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.23.33/picocfg.yaml.2026.12.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "37b7a60c-d662-4ed0-8083-249471462e94",
+      "commitTimeStamp": "2026-12-10T14:23:33.3706959Z",
+      "nuget:id": "PicoCfg.Yaml",
+      "nuget:version": "2026.12.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.23.33/soenneker.azure.openai.client.11.0.1112.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "37b7a60c-d662-4ed0-8083-249471462e94",
+      "commitTimeStamp": "2026-12-10T14:23:33.3706959Z",
+      "nuget:id": "Soenneker.Azure.OpenAI.Client",
+      "nuget:version": "11.0.1112"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.23.33/soenneker.blazor.consumers.base.11.0.1332.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "37b7a60c-d662-4ed0-8083-249471462e94",
+      "commitTimeStamp": "2026-12-10T14:23:33.3706959Z",
+      "nuget:id": "Soenneker.Blazor.Consumers.Base",
+      "nuget:version": "11.0.1332"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.23.33/credfeto.changelog.cmd.linux-x64.1.10.222.3166-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "37b7a60c-d662-4ed0-8083-249471462e94",
+      "commitTimeStamp": "2026-12-10T14:23:33.3706959Z",
+      "nuget:id": "Credfeto.ChangeLog.Cmd.linux-x64",
+      "nuget:version": "1.10.222.3166-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.23.33/soenneker.slack.openapiclientutil.11.0.234.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "37b7a60c-d662-4ed0-8083-249471462e94",
+      "commitTimeStamp": "2026-12-10T14:23:33.3706959Z",
+      "nuget:id": "Soenneker.Slack.OpenApiClientUtil",
+      "nuget:version": "11.0.234"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.23.33/soenneker.queue.client.11.0.3230.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "37b7a60c-d662-4ed0-8083-249471462e94",
+      "commitTimeStamp": "2026-12-10T14:23:33.3706959Z",
+      "nuget:id": "Soenneker.Queue.Client",
+      "nuget:version": "11.0.3230"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.23.33/soenneker.discord.httpclients.11.0.214.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "37b7a60c-d662-4ed0-8083-249471462e94",
+      "commitTimeStamp": "2026-12-10T14:23:33.3706959Z",
+      "nuget:id": "Soenneker.Discord.HttpClients",
+      "nuget:version": "11.0.214"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.23.33/picocfg.di.2026.12.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "37b7a60c-d662-4ed0-8083-249471462e94",
+      "commitTimeStamp": "2026-12-10T14:23:33.3706959Z",
+      "nuget:id": "PicoCfg.DI",
+      "nuget:version": "2026.12.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.23.33/clientcraft.0.1.0-alpha.61.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "37b7a60c-d662-4ed0-8083-249471462e94",
+      "commitTimeStamp": "2026-12-10T14:23:33.3706959Z",
+      "nuget:id": "ClientCraft",
+      "nuget:version": "0.1.0-alpha.61"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/superroute.swidget.winforms.0.2.12.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Superroute.SWidget.WinForms",
+      "nuget:version": "0.2.12"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/beamable.microservice.otel.exporter.7.4.1-preview.rc1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "beamable.microservice.otel.exporter",
+      "nuget:version": "7.4.1-PREVIEW.RC1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/soenneker.clay.httpclients.11.0.134.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Soenneker.Clay.HttpClients",
+      "nuget:version": "11.0.134"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/soenneker.posthog.openapiclientutil.11.0.262.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Soenneker.PostHog.OpenApiClientUtil",
+      "nuget:version": "11.0.262"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/soenneker.blob.upload.11.0.3405.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Soenneker.Blob.Upload",
+      "nuget:version": "11.0.3405"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/soenneker.stytch.openapiclientutil.11.0.214.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Soenneker.Stytch.OpenApiClientUtil",
+      "nuget:version": "11.0.214"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/beamable.templates.7.4.1-preview.rc1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Beamable.Templates",
+      "nuget:version": "7.4.1-PREVIEW.RC1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/credfeto.orchestrator.cmd.0.0.10.4127-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Credfeto.Orchestrator.Cmd",
+      "nuget:version": "0.0.10.4127-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/soenneker.blazor.floating.tooltips.11.0.986.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Soenneker.Blazor.Floating.Tooltips",
+      "nuget:version": "11.0.986"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/funfair.buildversion.gittagbuildnumber.6.2.20.2612-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "FunFair.BuildVersion.GitTagBuildNumber",
+      "nuget:version": "6.2.20.2612-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/beamable.unrealengine.7.4.1-preview.rc1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Beamable.UnrealEngine",
+      "nuget:version": "7.4.1-PREVIEW.RC1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/funfair.test.source.generator.6.4.8.3103-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "FunFair.Test.Source.Generator",
+      "nuget:version": "6.4.8.3103-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/credfeto.package.1.10.219.2995-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Credfeto.Package",
+      "nuget:version": "1.10.219.2995-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/soenneker.opensubtitles.openapiclientutil.11.0.255.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Soenneker.OpenSubtitles.OpenApiClientUtil",
+      "nuget:version": "11.0.255"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/mochi.ui.navigation.0.1.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Mochi.UI.Navigation",
+      "nuget:version": "0.1.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/credfeto.changelog.mcp.linux-x64.1.10.222.3166-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Credfeto.ChangeLog.Mcp.linux-x64",
+      "nuget:version": "1.10.222.3166-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/superroute.swidget.wpf.0.2.12.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Superroute.SWidget.Wpf",
+      "nuget:version": "0.2.12"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/soenneker.maf.pool.ollama.11.0.216.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "Soenneker.Maf.Pool.Ollama",
+      "nuget:version": "11.0.216"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.22.42/umbracoseovisualizer.19.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "0817eacb-aab5-4b79-bcac-95a0095183a8",
+      "commitTimeStamp": "2026-12-10T14:22:42.6785808Z",
+      "nuget:id": "UmbracoSeoVisualizer",
+      "nuget:version": "19.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/soenneker.huggingface.openapiclientutil.11.0.90.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Soenneker.HuggingFace.OpenApiClientUtil",
+      "nuget:version": "11.0.90"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/credfeto.dotnet.code.analysis.overrides.cmd.1.0.5.1095-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Credfeto.DotNet.Code.Analysis.Overrides.Cmd",
+      "nuget:version": "1.0.5.1095-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/credfeto.exceptions.sourcegenerator.0.0.30.760-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Credfeto.Exceptions.SourceGenerator",
+      "nuget:version": "0.0.30.760-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/soenneker.blazor.turnstile.11.0.3139.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Soenneker.Blazor.Turnstile",
+      "nuget:version": "11.0.3139"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/credfeto.database.source.generation.1.2.250.3137-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Credfeto.Database.Source.Generation",
+      "nuget:version": "1.2.250.3137-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/beamable.common.7.4.1-preview.rc1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Beamable.Common",
+      "nuget:version": "7.4.1-PREVIEW.RC1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/soenneker.onesignal.openapiclientutil.11.0.73.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Soenneker.OneSignal.OpenApiClientUtil",
+      "nuget:version": "11.0.73"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/skyline.dataminer.dev.utils.solutions.mediaops.plan.2.0.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Skyline.DataMiner.Dev.Utils.Solutions.MediaOps.Plan",
+      "nuget:version": "2.0.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/soenneker.autofaker.overrides.requests.entities.named.11.0.478.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Soenneker.AutoFaker.Overrides.Requests.Entities.Named",
+      "nuget:version": "11.0.478"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/credfeto.build.dotnet.server.0.0.14.379-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Credfeto.Build.Dotnet.Server",
+      "nuget:version": "0.0.14.379-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/soenneker.servicebus.queue.11.0.2507.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Soenneker.ServiceBus.Queue",
+      "nuget:version": "11.0.2507"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/soenneker.utils.datetimeoffsets.11.0.325.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Soenneker.Utils.DateTimeOffsets",
+      "nuget:version": "11.0.325"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/soenneker.extensions.datetimeoffsets.months.11.0.204.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Soenneker.Extensions.DateTimeOffsets.Months",
+      "nuget:version": "11.0.204"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/io.astrodynamics.cli.11.4.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "IO.Astrodynamics.CLI",
+      "nuget:version": "11.4.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/credfeto.changelog.cmd.1.10.222.3166-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Credfeto.ChangeLog.Cmd",
+      "nuget:version": "1.10.222.3166-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/beamable.otel.common.7.4.1-preview.rc1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "beamable.otel.common",
+      "nuget:version": "7.4.1-PREVIEW.RC1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/soenneker.semantickernel.pool.gemini.11.0.708.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Soenneker.SemanticKernel.Pool.Gemini",
+      "nuget:version": "11.0.708"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/soenneker.openrouter.openapiclientutil.11.0.297.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Soenneker.OpenRouter.OpenApiClientUtil",
+      "nuget:version": "11.0.297"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/soenneker.jsonschema.tocsharp.11.0.109.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Soenneker.JsonSchema.ToCSharp",
+      "nuget:version": "11.0.109"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/soenneker.blazor.utils.jsvariable.11.0.1543.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Soenneker.Blazor.Utils.JsVariable",
+      "nuget:version": "11.0.1543"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/soenneker.maf.pool.gemini.11.0.229.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Soenneker.Maf.Pool.Gemini",
+      "nuget:version": "11.0.229"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.54/credfeto.orchestrator.cmd.linux-x64.0.0.10.4127-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57d12064-eda2-4b48-b847-1b8e71968d7b",
+      "commitTimeStamp": "2026-12-10T14:21:54.1468778Z",
+      "nuget:id": "Credfeto.Orchestrator.Cmd.linux-x64",
+      "nuget:version": "0.0.10.4127-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/soenneker.email.util.11.0.806.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "Soenneker.Email.Util",
+      "nuget:version": "11.0.806"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/beamable.unityengine.addressables.7.4.1-preview.rc1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "Beamable.UnityEngine.Addressables",
+      "nuget:version": "7.4.1-PREVIEW.RC1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/xrmsync.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "XrmSync",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/beamable.unityengine.7.4.1-preview.rc1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "Beamable.UnityEngine",
+      "nuget:version": "7.4.1-PREVIEW.RC1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/beamable.tools.7.4.1-preview.rc1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "Beamable.Tools",
+      "nuget:version": "7.4.1-PREVIEW.RC1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/beamable.server.common.7.4.1-preview.rc1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "Beamable.Server.Common",
+      "nuget:version": "7.4.1-PREVIEW.RC1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/credfeto.changelog.mcp.1.10.222.3166-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "Credfeto.ChangeLog.Mcp",
+      "nuget:version": "1.10.222.3166-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/soenneker.resend.emails.11.0.474.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "Soenneker.Resend.Emails",
+      "nuget:version": "11.0.474"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/itenterprise.maui.common.1.0.102.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "ItEnterprise.Maui.Common",
+      "nuget:version": "1.0.102"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/stingraydbmasking.blazor.2.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "StingrayDbMasking.Blazor",
+      "nuget:version": "2.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/zonit.extensions.configuration.10.0.0-preview.28.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "Zonit.Extensions.Configuration",
+      "nuget:version": "10.0.0-preview.28"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/credfeto.build.python.server.linux-x64.0.0.14.379-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "Credfeto.Build.Python.Server.linux-x64",
+      "nuget:version": "0.0.14.379-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/credfeto.database.interfaces.1.2.250.3137-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "Credfeto.Database.Interfaces",
+      "nuget:version": "1.2.250.3137-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/credfeto.build.node.server.0.0.14.379-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "Credfeto.Build.Node.Server",
+      "nuget:version": "0.0.14.379-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.21.02/skyline.dataminer.dev.utils.solutions.mediaops.plan.protocol.2.0.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ccaa5fa7-bcb8-43c8-ad7d-8b57369ebe08",
+      "commitTimeStamp": "2026-12-10T14:21:02.5297468Z",
+      "nuget:id": "Skyline.DataMiner.Dev.Utils.Solutions.MediaOps.Plan.Protocol",
+      "nuget:version": "2.0.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/credfeto.database.migrations.sqlserver.1.2.250.3137-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "Credfeto.Database.Migrations.SqlServer",
+      "nuget:version": "1.2.250.3137-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/uno.winui.devserver.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "Uno.WinUI.DevServer",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/soenneker.tailscale.openapiclientutil.11.0.169.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "Soenneker.Tailscale.OpenApiClientUtil",
+      "nuget:version": "11.0.169"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/stingraydbmasking.2.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "StingrayDbMasking",
+      "nuget:version": "2.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/funfair.codeanalysis.7.2.33.2886-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "FunFair.CodeAnalysis",
+      "nuget:version": "7.2.33.2886-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/mongodb.entityframeworkcore.9.2.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "MongoDB.EntityFrameworkCore",
+      "nuget:version": "9.2.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/soenneker.gitlab.openapiclientutil.11.0.383.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "Soenneker.GitLab.OpenApiClientUtil",
+      "nuget:version": "11.0.383"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/credfeto.build.python.server.0.0.14.379-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "Credfeto.Build.Python.Server",
+      "nuget:version": "0.0.14.379-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/myjetwallet.service.defiearn.client.2.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "MyJetWallet.Service.DefiEarn.Client",
+      "nuget:version": "2.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/picoactor.eventstore.jsonl.2026.14.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "PicoActor.EventStore.Jsonl",
+      "nuget:version": "2026.14.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/aepsharp.0.21.0-preview.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "AepSharp",
+      "nuget:version": "0.21.0-preview.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/minimalkafka.0.19.0-alpha002.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "MinimalKafka",
+      "nuget:version": "0.19.0-alpha002"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/soenneker.railway.httpclients.11.0.79.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "Soenneker.Railway.HttpClients",
+      "nuget:version": "11.0.79"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/soenneker.tests.attributes.local.11.0.213.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "Soenneker.Tests.Attributes.Local",
+      "nuget:version": "11.0.213"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/zonit.extensions.10.0.0-preview.28.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "Zonit.Extensions",
+      "nuget:version": "10.0.0-preview.28"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.20.16/soenneker.plex.httpclients.11.0.218.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "253abf2a-ffbb-4ace-ae24-5f6b5b01d6f8",
+      "commitTimeStamp": "2026-12-10T14:20:16.7970289Z",
+      "nuget:id": "Soenneker.Plex.HttpClients",
+      "nuget:version": "11.0.218"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/funfair.test.infrastructure.6.4.8.3103-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "FunFair.Test.Infrastructure",
+      "nuget:version": "6.4.8.3103-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/openurzednik.diagnostics.1.2.0-preview.21.gc7517c456c.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "OpenUrzednik.Diagnostics",
+      "nuget:version": "1.2.0-preview.21.gc7517c456c"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/stingraydbmasking.postgresql.2.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "StingrayDbMasking.PostgreSql",
+      "nuget:version": "2.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/openurzednik.core.1.2.0-preview.21.gc7517c456c.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "OpenUrzednik.Core",
+      "nuget:version": "1.2.0-preview.21.gc7517c456c"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/cds.imagedisplay.opencvsharp4.1.1.13.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "CDS.ImageDisplay.OpenCvSharp4",
+      "nuget:version": "1.1.13"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/skyline.dataminer.dev.utils.solutions.mediaops.plan.gqi.2.0.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "Skyline.DataMiner.Dev.Utils.Solutions.MediaOps.Plan.GQI",
+      "nuget:version": "2.0.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/soenneker.blazor.utils.resourceloader.11.0.1923.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "Soenneker.Blazor.Utils.ResourceLoader",
+      "nuget:version": "11.0.1923"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/soenneker.pdfs.html.11.0.167.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "Soenneker.Pdfs.Html",
+      "nuget:version": "11.0.167"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/picoactor.2026.14.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "PicoActor",
+      "nuget:version": "2026.14.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/soenneker.incident.openapiclientutil.11.0.57.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "Soenneker.Incident.OpenApiClientUtil",
+      "nuget:version": "11.0.57"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/picoactor.abs.2026.14.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "PicoActor.Abs",
+      "nuget:version": "2026.14.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/soenneker.extensions.timespan.11.0.1896.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "Soenneker.Extensions.TimeSpan",
+      "nuget:version": "11.0.1896"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/soenneker.paddle.openapiclientutil.11.0.248.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "Soenneker.Paddle.OpenApiClientUtil",
+      "nuget:version": "11.0.248"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/funfair.test.common.6.4.8.3103-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "FunFair.Test.Common",
+      "nuget:version": "6.4.8.3103-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/soenneker.fastly.httpclients.11.0.210.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "Soenneker.Fastly.HttpClients",
+      "nuget:version": "11.0.210"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/newblack.eva.sdk.856.0.3546.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "NewBlack.EVA.SDK",
+      "nuget:version": "856.0.3546"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/minimalkafka.rocksdb.0.19.0-alpha002.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "MinimalKafka.RocksDB",
+      "nuget:version": "0.19.0-alpha002"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/soenneker.render.openapiclientutil.11.0.307.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "Soenneker.Render.OpenApiClientUtil",
+      "nuget:version": "11.0.307"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.19.31/denohost.runtime.osx-arm64.2.9.9.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c8d282e2-dd3c-4978-979a-484de8e7d832",
+      "commitTimeStamp": "2026-12-10T14:19:31.6533046Z",
+      "nuget:id": "DenoHost.Runtime.osx-arm64",
+      "nuget:version": "2.9.9"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/soenneker.runners.redis.locks.11.0.867.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Soenneker.Runners.Redis.Locks",
+      "nuget:version": "11.0.867"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/soenneker.github.repositories.rulesets.11.0.1849.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Soenneker.GitHub.Repositories.Rulesets",
+      "nuget:version": "11.0.1849"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/uno.winrt.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Uno.WinRT",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/uno.devserver.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Uno.DevServer",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/zonit.extensions.website.10.0.0-preview.28.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Zonit.Extensions.Website",
+      "nuget:version": "10.0.0-preview.28"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/picoactor.eventstore.inmemory.2026.14.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "PicoActor.EventStore.InMemory",
+      "nuget:version": "2026.14.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/soenneker.asana.openapiclientutil.11.0.321.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Soenneker.Asana.OpenApiClientUtil",
+      "nuget:version": "11.0.321"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/soenneker.composio.openapiclientutil.11.0.351.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Soenneker.Composio.OpenApiClientUtil",
+      "nuget:version": "11.0.351"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/soenneker.loops.contacts.11.0.418.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Soenneker.Loops.Contacts",
+      "nuget:version": "11.0.418"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/soenneker.anthropic.openapiclientutil.11.0.71.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Soenneker.Anthropic.OpenApiClientUtil",
+      "nuget:version": "11.0.71"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/zonit.extensions.auth.10.0.0-preview.28.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Zonit.Extensions.Auth",
+      "nuget:version": "10.0.0-preview.28"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/myjetwallet.service.dynamicwallet.client.2.82.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "MyJetWallet.Service.DynamicWallet.Client",
+      "nuget:version": "2.82.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/blazorify.bootstrap.1.2.0-preview.261210140614.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Blazorify.Bootstrap",
+      "nuget:version": "1.2.0-preview.261210140614"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/skyline.dataminer.dev.utils.solutions.mediaops.plan.automation.2.0.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Skyline.DataMiner.Dev.Utils.Solutions.MediaOps.Plan.Automation",
+      "nuget:version": "2.0.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/credfeto.build.dotnet.server.linux-x64.0.0.14.379-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Credfeto.Build.Dotnet.Server.linux-x64",
+      "nuget:version": "0.0.14.379-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/zonit.extensions.website.mudblazor.10.0.0-preview.28.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Zonit.Extensions.Website.MudBlazor",
+      "nuget:version": "10.0.0-preview.28"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/soenneker.planetscale.openapiclientutil.11.0.135.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Soenneker.PlanetScale.OpenApiClientUtil",
+      "nuget:version": "11.0.135"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/stingraydbmasking.mysql.2.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "StingrayDbMasking.MySql",
+      "nuget:version": "2.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/tuan2.bl.update.1.0.0-build.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Tuan2.BL.Update",
+      "nuget:version": "1.0.0-build.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/soenneker.gen.razor.routes.11.0.144.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Soenneker.Gen.Razor.Routes",
+      "nuget:version": "11.0.144"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.18.43/soenneker.pinterest.httpclients.11.0.49.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2dbc7a51-2c06-41d5-8234-d198e1cc269b",
+      "commitTimeStamp": "2026-12-10T14:18:43.7856916Z",
+      "nuget:id": "Soenneker.Pinterest.HttpClients",
+      "nuget:version": "11.0.49"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.56/bframeworkwebcontrols.5.0.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "571dadbb-256f-4372-863f-5900e7998efa",
+      "commitTimeStamp": "2026-12-10T14:17:56.9566182Z",
+      "nuget:id": "BFrameworkWebControls",
+      "nuget:version": "5.0.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.56/soenneker.blazor.chatwoot.11.0.1241.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "571dadbb-256f-4372-863f-5900e7998efa",
+      "commitTimeStamp": "2026-12-10T14:17:56.9566182Z",
+      "nuget:id": "Soenneker.Blazor.Chatwoot",
+      "nuget:version": "11.0.1241"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.56/soenneker.extensions.httprequestmessage.11.0.1486.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "571dadbb-256f-4372-863f-5900e7998efa",
+      "commitTimeStamp": "2026-12-10T14:17:56.9566182Z",
+      "nuget:id": "Soenneker.Extensions.HttpRequestMessage",
+      "nuget:version": "11.0.1486"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.56/kebechet.maui.microsoftclarity.android.3.11.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "571dadbb-256f-4372-863f-5900e7998efa",
+      "commitTimeStamp": "2026-12-10T14:17:56.9566182Z",
+      "nuget:id": "Kebechet.Maui.MicrosoftClarity.Android",
+      "nuget:version": "3.11.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.56/denohost.runtime.osx-x64.2.9.9.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "571dadbb-256f-4372-863f-5900e7998efa",
+      "commitTimeStamp": "2026-12-10T14:17:56.9566182Z",
+      "nuget:id": "DenoHost.Runtime.osx-x64",
+      "nuget:version": "2.9.9"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.56/fellowshipanalyzer.codex.sdk.1.1.54.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "571dadbb-256f-4372-863f-5900e7998efa",
+      "commitTimeStamp": "2026-12-10T14:17:56.9566182Z",
+      "nuget:id": "FellowshipAnalyzer.Codex.SDK",
+      "nuget:version": "1.1.54"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.56/sfa.das.recruit.contracts.0.8.128-prerelease-12.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "571dadbb-256f-4372-863f-5900e7998efa",
+      "commitTimeStamp": "2026-12-10T14:17:56.9566182Z",
+      "nuget:id": "SFA.DAS.Recruit.Contracts",
+      "nuget:version": "0.8.128-prerelease-12"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.56/soenneker.anthropic.httpclients.11.0.49.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "571dadbb-256f-4372-863f-5900e7998efa",
+      "commitTimeStamp": "2026-12-10T14:17:56.9566182Z",
+      "nuget:id": "Soenneker.Anthropic.HttpClients",
+      "nuget:version": "11.0.49"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.56/openurzednik.transport.http.1.2.0-preview.21.gc7517c456c.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "571dadbb-256f-4372-863f-5900e7998efa",
+      "commitTimeStamp": "2026-12-10T14:17:56.9566182Z",
+      "nuget:id": "OpenUrzednik.Transport.Http",
+      "nuget:version": "1.2.0-preview.21.gc7517c456c"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.56/soenneker.groq.httpclients.11.0.137.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "571dadbb-256f-4372-863f-5900e7998efa",
+      "commitTimeStamp": "2026-12-10T14:17:56.9566182Z",
+      "nuget:id": "Soenneker.Groq.HttpClients",
+      "nuget:version": "11.0.137"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.56/rdcore.sdk.0.3.4-alpha.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "571dadbb-256f-4372-863f-5900e7998efa",
+      "commitTimeStamp": "2026-12-10T14:17:56.9566182Z",
+      "nuget:id": "RDCore.SDK",
+      "nuget:version": "0.3.4-alpha"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.09/openurzednik.mf.whitelist.1.2.0-preview.21.gc7517c456c.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "775b38d9-5018-4100-8265-73713b2cd5af",
+      "commitTimeStamp": "2026-12-10T14:17:09.3725362Z",
+      "nuget:id": "OpenUrzednik.MF.WhiteList",
+      "nuget:version": "1.2.0-preview.21.gc7517c456c"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.09/uno.winui.runtime.headless.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "775b38d9-5018-4100-8265-73713b2cd5af",
+      "commitTimeStamp": "2026-12-10T14:17:09.3725362Z",
+      "nuget:id": "Uno.WinUI.Runtime.Headless",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.09/beamable.microservice.runtime.7.4.1-preview.rc1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "775b38d9-5018-4100-8265-73713b2cd5af",
+      "commitTimeStamp": "2026-12-10T14:17:09.3725362Z",
+      "nuget:id": "Beamable.Microservice.Runtime",
+      "nuget:version": "7.4.1-PREVIEW.RC1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.09/stingraydbmasking.ldap.2.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "775b38d9-5018-4100-8265-73713b2cd5af",
+      "commitTimeStamp": "2026-12-10T14:17:09.3725362Z",
+      "nuget:id": "StingrayDbMasking.Ldap",
+      "nuget:version": "2.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.09/wod.sdk.beta.be.files.formats.11.0.3-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "775b38d9-5018-4100-8265-73713b2cd5af",
+      "commitTimeStamp": "2026-12-10T14:17:09.3725362Z",
+      "nuget:id": "WoD.Sdk.Beta.Be.Files.Formats",
+      "nuget:version": "11.0.3-beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.09/soenneker.email.senders.resend.11.0.928.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "775b38d9-5018-4100-8265-73713b2cd5af",
+      "commitTimeStamp": "2026-12-10T14:17:09.3725362Z",
+      "nuget:id": "Soenneker.Email.Senders.Resend",
+      "nuget:version": "11.0.928"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.09/esox.sharpandrusty.1.8.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "775b38d9-5018-4100-8265-73713b2cd5af",
+      "commitTimeStamp": "2026-12-10T14:17:09.3725362Z",
+      "nuget:id": "Esox.SharpAndRusty",
+      "nuget:version": "1.8.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.09/beamable.tooling.common.7.4.1-preview.rc1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "775b38d9-5018-4100-8265-73713b2cd5af",
+      "commitTimeStamp": "2026-12-10T14:17:09.3725362Z",
+      "nuget:id": "Beamable.Tooling.Common",
+      "nuget:version": "7.4.1-PREVIEW.RC1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.09/qimerp.shared.common.testing.4.12.0-install.4.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "775b38d9-5018-4100-8265-73713b2cd5af",
+      "commitTimeStamp": "2026-12-10T14:17:09.3725362Z",
+      "nuget:id": "QimErp.Shared.Common.Testing",
+      "nuget:version": "4.12.0-install.4"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.09/dangl.avacloud.client.public.1.70.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "775b38d9-5018-4100-8265-73713b2cd5af",
+      "commitTimeStamp": "2026-12-10T14:17:09.3725362Z",
+      "nuget:id": "Dangl.AVACloud.Client.Public",
+      "nuget:version": "1.70.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.09/soenneker.graph.client.11.0.1849.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "775b38d9-5018-4100-8265-73713b2cd5af",
+      "commitTimeStamp": "2026-12-10T14:17:09.3725362Z",
+      "nuget:id": "Soenneker.Graph.Client",
+      "nuget:version": "11.0.1849"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.09/uno.winui.xamlhost.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "775b38d9-5018-4100-8265-73713b2cd5af",
+      "commitTimeStamp": "2026-12-10T14:17:09.3725362Z",
+      "nuget:id": "Uno.WinUI.XamlHost",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.09/soenneker.bandwidth.openapiclientutil.11.0.324.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "775b38d9-5018-4100-8265-73713b2cd5af",
+      "commitTimeStamp": "2026-12-10T14:17:09.3725362Z",
+      "nuget:id": "Soenneker.Bandwidth.OpenApiClientUtil",
+      "nuget:version": "11.0.324"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.17.09/toamaisutaa.passwordvalidation.hibp.0.16.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "775b38d9-5018-4100-8265-73713b2cd5af",
+      "commitTimeStamp": "2026-12-10T14:17:09.3725362Z",
+      "nuget:id": "Toamaisutaa.PasswordValidation.Hibp",
+      "nuget:version": "0.16.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.16.21/soenneker.bitly.httpclients.11.0.213.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c43a5ffc-ac36-4753-b8b5-b376dfa7ebe3",
+      "commitTimeStamp": "2026-12-10T14:16:21.6548761Z",
+      "nuget:id": "Soenneker.Bitly.HttpClients",
+      "nuget:version": "11.0.213"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.16.21/soenneker.sonarr.httpclients.11.0.221.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c43a5ffc-ac36-4753-b8b5-b376dfa7ebe3",
+      "commitTimeStamp": "2026-12-10T14:16:21.6548761Z",
+      "nuget:id": "Soenneker.Sonarr.HttpClients",
+      "nuget:version": "11.0.221"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.16.21/soenneker.utils.paths.resources.11.0.360.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c43a5ffc-ac36-4753-b8b5-b376dfa7ebe3",
+      "commitTimeStamp": "2026-12-10T14:16:21.6548761Z",
+      "nuget:id": "Soenneker.Utils.Paths.Resources",
+      "nuget:version": "11.0.360"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.16.21/qimerp.shared.common.4.12.0-install.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c43a5ffc-ac36-4753-b8b5-b376dfa7ebe3",
+      "commitTimeStamp": "2026-12-10T14:16:21.6548761Z",
+      "nuget:id": "QimErp.Shared.Common",
+      "nuget:version": "4.12.0-install.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.16.21/soenneker.quark.gen.tailwind.manifest.11.0.390.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c43a5ffc-ac36-4753-b8b5-b376dfa7ebe3",
+      "commitTimeStamp": "2026-12-10T14:16:21.6548761Z",
+      "nuget:id": "Soenneker.Quark.Gen.Tailwind.Manifest",
+      "nuget:version": "11.0.390"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.16.21/uno.winui.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c43a5ffc-ac36-4753-b8b5-b376dfa7ebe3",
+      "commitTimeStamp": "2026-12-10T14:16:21.6548761Z",
+      "nuget:id": "Uno.WinUI",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.16.21/soenneker.servicebus.admin.11.0.1757.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c43a5ffc-ac36-4753-b8b5-b376dfa7ebe3",
+      "commitTimeStamp": "2026-12-10T14:16:21.6548761Z",
+      "nuget:id": "Soenneker.ServiceBus.Admin",
+      "nuget:version": "11.0.1757"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.16.21/openurzednik.extensions.logging.1.2.0-preview.21.gc7517c456c.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c43a5ffc-ac36-4753-b8b5-b376dfa7ebe3",
+      "commitTimeStamp": "2026-12-10T14:16:21.6548761Z",
+      "nuget:id": "OpenUrzednik.Extensions.Logging",
+      "nuget:version": "1.2.0-preview.21.gc7517c456c"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.16.21/openurzednik.nbp.dependencyinjection.1.2.0-preview.21.gc7517c456c.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c43a5ffc-ac36-4753-b8b5-b376dfa7ebe3",
+      "commitTimeStamp": "2026-12-10T14:16:21.6548761Z",
+      "nuget:id": "OpenUrzednik.Nbp.DependencyInjection",
+      "nuget:version": "1.2.0-preview.21.gc7517c456c"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.16.21/dotnetefcoremcp.server.efcore11.1.0.5-preview.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c43a5ffc-ac36-4753-b8b5-b376dfa7ebe3",
+      "commitTimeStamp": "2026-12-10T14:16:21.6548761Z",
+      "nuget:id": "DotnetEfCoreMcp.Server.EfCore11",
+      "nuget:version": "1.0.5-preview"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.16.21/dotnetefcoremcp.server.1.0.5-preview.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c43a5ffc-ac36-4753-b8b5-b376dfa7ebe3",
+      "commitTimeStamp": "2026-12-10T14:16:21.6548761Z",
+      "nuget:id": "DotnetEfCoreMcp.Server",
+      "nuget:version": "1.0.5-preview"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.16.21/reignite.profiler.netfx.1.0.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c43a5ffc-ac36-4753-b8b5-b376dfa7ebe3",
+      "commitTimeStamp": "2026-12-10T14:16:21.6548761Z",
+      "nuget:id": "Reignite.Profiler.NetFx",
+      "nuget:version": "1.0.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/openurzednik.mf.whitelist.dependencyinjection.1.2.0-preview.21.gc7517c456c.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "OpenUrzednik.MF.WhiteList.DependencyInjection",
+      "nuget:version": "1.2.0-preview.21.gc7517c456c"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/zonit.extensions.organizations.10.0.0-preview.28.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "Zonit.Extensions.Organizations",
+      "nuget:version": "10.0.0-preview.28"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/toamaisutaa.email.smtp.0.16.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "Toamaisutaa.Email.Smtp",
+      "nuget:version": "0.16.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/soenneker.utils.memorystream.11.0.1658.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "Soenneker.Utils.MemoryStream",
+      "nuget:version": "11.0.1658"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/soenneker.blazor.apiclient.11.0.3402.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "Soenneker.Blazor.ApiClient",
+      "nuget:version": "11.0.3402"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/stingraydbmasking.oracle.2.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "StingrayDbMasking.Oracle",
+      "nuget:version": "2.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/uno.winui.devserver.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "Uno.WinUI.DevServer",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/soenneker.groq.openapiclientutil.11.0.185.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "Soenneker.Groq.OpenApiClientUtil",
+      "nuget:version": "11.0.185"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/uno.winui.googleplay.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "Uno.WinUI.GooglePlay",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/soenneker.mailgun.openapiclientutil.11.0.267.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "Soenneker.Mailgun.OpenApiClientUtil",
+      "nuget:version": "11.0.267"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/soenneker.bradix.suite.11.0.468.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "Soenneker.Bradix.Suite",
+      "nuget:version": "11.0.468"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/soenneker.nws.openapiclientutil.11.0.270.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "Soenneker.Nws.OpenApiClientUtil",
+      "nuget:version": "11.0.270"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/dtpipe.1.23.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "dtpipe",
+      "nuget:version": "1.23.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/chillicream.nitro.app.34.0.0-insider.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "ChilliCream.Nitro.App",
+      "nuget:version": "34.0.0-insider.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/soenneker.managers.hashchecking.11.0.953.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "Soenneker.Managers.HashChecking",
+      "nuget:version": "11.0.953"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/toamaisutaa.entityframeworkcore.0.16.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "Toamaisutaa.EntityFrameworkCore",
+      "nuget:version": "0.16.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/soenneker.queue.service.11.0.3015.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "Soenneker.Queue.Service",
+      "nuget:version": "11.0.3015"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.15.30/soenneker.openai.client.chat.11.0.1419.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4c3c76a-c9cc-43c7-a8a7-21525ae2dccb",
+      "commitTimeStamp": "2026-12-10T14:15:30.5967131Z",
+      "nuget:id": "Soenneker.OpenAI.Client.Chat",
+      "nuget:version": "11.0.1419"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.14.35/stingraydbmasking.core.2.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6d6a8504-ebd6-4f30-9d3d-e68f5b70529c",
+      "commitTimeStamp": "2026-12-10T14:14:35.9980845Z",
+      "nuget:id": "StingrayDbMasking.Core",
+      "nuget:version": "2.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.14.35/toamaisutaa.passkeys.0.16.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6d6a8504-ebd6-4f30-9d3d-e68f5b70529c",
+      "commitTimeStamp": "2026-12-10T14:14:35.9980845Z",
+      "nuget:id": "Toamaisutaa.Passkeys",
+      "nuget:version": "0.16.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.14.35/denohost.runtime.win-arm64.2.9.9.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6d6a8504-ebd6-4f30-9d3d-e68f5b70529c",
+      "commitTimeStamp": "2026-12-10T14:14:35.9980845Z",
+      "nuget:id": "DenoHost.Runtime.win-arm64",
+      "nuget:version": "2.9.9"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.14.35/minimalkafka.dashboard.0.19.0-alpha002.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6d6a8504-ebd6-4f30-9d3d-e68f5b70529c",
+      "commitTimeStamp": "2026-12-10T14:14:35.9980845Z",
+      "nuget:id": "MinimalKafka.Dashboard",
+      "nuget:version": "0.19.0-alpha002"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.14.35/soenneker.launchdarkly.openapiclientutil.11.0.198.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6d6a8504-ebd6-4f30-9d3d-e68f5b70529c",
+      "commitTimeStamp": "2026-12-10T14:14:35.9980845Z",
+      "nuget:id": "Soenneker.LaunchDarkly.OpenApiClientUtil",
+      "nuget:version": "11.0.198"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.14.35/soenneker.twilio.restclient.11.0.2841.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6d6a8504-ebd6-4f30-9d3d-e68f5b70529c",
+      "commitTimeStamp": "2026-12-10T14:14:35.9980845Z",
+      "nuget:id": "Soenneker.Twilio.RestClient",
+      "nuget:version": "11.0.2841"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.13.49/soenneker.google.calendar.httpclients.11.0.43.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8686cdde-6a6c-4b07-859e-fbbc2024dff3",
+      "commitTimeStamp": "2026-12-10T14:13:49.1685689Z",
+      "nuget:id": "Soenneker.Google.Calendar.HttpClients",
+      "nuget:version": "11.0.43"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.13.49/soenneker.box.openapiclientutil.11.0.290.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8686cdde-6a6c-4b07-859e-fbbc2024dff3",
+      "commitTimeStamp": "2026-12-10T14:13:49.1685689Z",
+      "nuget:id": "Soenneker.Box.OpenApiClientUtil",
+      "nuget:version": "11.0.290"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.13.49/soenneker.azure.notificationhubs.service.11.0.133.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8686cdde-6a6c-4b07-859e-fbbc2024dff3",
+      "commitTimeStamp": "2026-12-10T14:13:49.1685689Z",
+      "nuget:id": "Soenneker.Azure.NotificationHubs.Service",
+      "nuget:version": "11.0.133"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.13.49/soenneker.managers.hashsaving.11.0.1463.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8686cdde-6a6c-4b07-859e-fbbc2024dff3",
+      "commitTimeStamp": "2026-12-10T14:13:49.1685689Z",
+      "nuget:id": "Soenneker.Managers.HashSaving",
+      "nuget:version": "11.0.1463"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.13.49/esox.sharpandrusty.analyzers.1.7.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8686cdde-6a6c-4b07-859e-fbbc2024dff3",
+      "commitTimeStamp": "2026-12-10T14:13:49.1685689Z",
+      "nuget:id": "Esox.SharpAndRusty.Analyzers",
+      "nuget:version": "1.7.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.13.49/stingraydbmasking.aspnetcore.2.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8686cdde-6a6c-4b07-859e-fbbc2024dff3",
+      "commitTimeStamp": "2026-12-10T14:13:49.1685689Z",
+      "nuget:id": "StingrayDbMasking.AspNetCore",
+      "nuget:version": "2.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.13.49/tfssync.0.9.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8686cdde-6a6c-4b07-859e-fbbc2024dff3",
+      "commitTimeStamp": "2026-12-10T14:13:49.1685689Z",
+      "nuget:id": "TfsSync",
+      "nuget:version": "0.9.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.13.49/soenneker.segment.openapiclientutil.11.0.189.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8686cdde-6a6c-4b07-859e-fbbc2024dff3",
+      "commitTimeStamp": "2026-12-10T14:13:49.1685689Z",
+      "nuget:id": "Soenneker.Segment.OpenApiClientUtil",
+      "nuget:version": "11.0.189"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.13.49/restyard.client.extensions.systemnethttp.5.0.0-ci.11.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8686cdde-6a6c-4b07-859e-fbbc2024dff3",
+      "commitTimeStamp": "2026-12-10T14:13:49.1685689Z",
+      "nuget:id": "RESTyard.Client.Extensions.SystemNetHttp",
+      "nuget:version": "5.0.0-ci.11"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.13.49/soenneker.esbuild.util.11.0.113.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8686cdde-6a6c-4b07-859e-fbbc2024dff3",
+      "commitTimeStamp": "2026-12-10T14:13:49.1685689Z",
+      "nuget:id": "Soenneker.Esbuild.Util",
+      "nuget:version": "11.0.113"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.13.49/zonit.extensions.cultures.10.0.0-preview.28.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8686cdde-6a6c-4b07-859e-fbbc2024dff3",
+      "commitTimeStamp": "2026-12-10T14:13:49.1685689Z",
+      "nuget:id": "Zonit.Extensions.Cultures",
+      "nuget:version": "10.0.0-preview.28"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.13.49/openurzednik.nbp.1.2.0-preview.21.gc7517c456c.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8686cdde-6a6c-4b07-859e-fbbc2024dff3",
+      "commitTimeStamp": "2026-12-10T14:13:49.1685689Z",
+      "nuget:id": "OpenUrzednik.Nbp",
+      "nuget:version": "1.2.0-preview.21.gc7517c456c"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.13.49/uno.winui.runtime.win32.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8686cdde-6a6c-4b07-859e-fbbc2024dff3",
+      "commitTimeStamp": "2026-12-10T14:13:49.1685689Z",
+      "nuget:id": "Uno.WinUI.Runtime.Win32",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.57/toamaisutaa.entityframeworkcore.migrations.sqlserver.0.16.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60385595-d62e-43ec-a72b-5550829826d6",
+      "commitTimeStamp": "2026-12-10T14:12:57.4086001Z",
+      "nuget:id": "Toamaisutaa.EntityFrameworkCore.Migrations.SqlServer",
+      "nuget:version": "0.16.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.57/soenneker.typesafeai.openapiclientutil.11.0.68.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60385595-d62e-43ec-a72b-5550829826d6",
+      "commitTimeStamp": "2026-12-10T14:12:57.4086001Z",
+      "nuget:id": "Soenneker.TypesafeAi.OpenApiClientUtil",
+      "nuget:version": "11.0.68"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.57/soenneker.blazor.webpush.11.0.11.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60385595-d62e-43ec-a72b-5550829826d6",
+      "commitTimeStamp": "2026-12-10T14:12:57.4086001Z",
+      "nuget:id": "Soenneker.Blazor.WebPush",
+      "nuget:version": "11.0.11"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.57/qimerp.shared.common.testing.4.12.0-install.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60385595-d62e-43ec-a72b-5550829826d6",
+      "commitTimeStamp": "2026-12-10T14:12:57.4086001Z",
+      "nuget:id": "QimErp.Shared.Common.Testing",
+      "nuget:version": "4.12.0-install.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.57/uno.winui.runtime.appleuikit.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60385595-d62e-43ec-a72b-5550829826d6",
+      "commitTimeStamp": "2026-12-10T14:12:57.4086001Z",
+      "nuget:id": "Uno.WinUI.Runtime.AppleUIKit",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.57/clmi.api.sdk.v2.1.0.0-preview.54130.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60385595-d62e-43ec-a72b-5550829826d6",
+      "commitTimeStamp": "2026-12-10T14:12:57.4086001Z",
+      "nuget:id": "Clmi.Api.Sdk.v2",
+      "nuget:version": "1.0.0-preview.54130"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.57/toamaisutaa.entityframeworkcore.migrations.sqlite.0.16.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60385595-d62e-43ec-a72b-5550829826d6",
+      "commitTimeStamp": "2026-12-10T14:12:57.4086001Z",
+      "nuget:id": "Toamaisutaa.EntityFrameworkCore.Migrations.Sqlite",
+      "nuget:version": "0.16.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.57/soenneker.docker.registry.openapiclientutil.11.0.154.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60385595-d62e-43ec-a72b-5550829826d6",
+      "commitTimeStamp": "2026-12-10T14:12:57.4086001Z",
+      "nuget:id": "Soenneker.Docker.Registry.OpenApiClientUtil",
+      "nuget:version": "11.0.154"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.57/zonit.extensions.projects.10.0.0-preview.28.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60385595-d62e-43ec-a72b-5550829826d6",
+      "commitTimeStamp": "2026-12-10T14:12:57.4086001Z",
+      "nuget:id": "Zonit.Extensions.Projects",
+      "nuget:version": "10.0.0-preview.28"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.57/denohost.runtime.win-x64.2.9.9.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60385595-d62e-43ec-a72b-5550829826d6",
+      "commitTimeStamp": "2026-12-10T14:12:57.4086001Z",
+      "nuget:id": "DenoHost.Runtime.win-x64",
+      "nuget:version": "2.9.9"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.57/dangl.avacloud.client.shared.1.70.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60385595-d62e-43ec-a72b-5550829826d6",
+      "commitTimeStamp": "2026-12-10T14:12:57.4086001Z",
+      "nuget:id": "Dangl.AVACloud.Client.Shared",
+      "nuget:version": "1.70.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.57/soenneker.facebook.openapiclientutil.11.0.162.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60385595-d62e-43ec-a72b-5550829826d6",
+      "commitTimeStamp": "2026-12-10T14:12:57.4086001Z",
+      "nuget:id": "Soenneker.Facebook.OpenApiClientUtil",
+      "nuget:version": "11.0.162"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.57/toamaisutaa.openidconnect.0.16.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60385595-d62e-43ec-a72b-5550829826d6",
+      "commitTimeStamp": "2026-12-10T14:12:57.4086001Z",
+      "nuget:id": "Toamaisutaa.OpenIdConnect",
+      "nuget:version": "0.16.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.57/saraff.twain.mcp.0.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60385595-d62e-43ec-a72b-5550829826d6",
+      "commitTimeStamp": "2026-12-10T14:12:57.4086001Z",
+      "nuget:id": "Saraff.Twain.Mcp",
+      "nuget:version": "0.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.07/soenneker.linkedin.openapiclientutil.11.0.153.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "806b201c-c1aa-409f-a821-146cfed12599",
+      "commitTimeStamp": "2026-12-10T14:12:07.6697313Z",
+      "nuget:id": "Soenneker.LinkedIn.OpenApiClientUtil",
+      "nuget:version": "11.0.153"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.07/soenneker.managers.runners.11.0.2827.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "806b201c-c1aa-409f-a821-146cfed12599",
+      "commitTimeStamp": "2026-12-10T14:12:07.6697313Z",
+      "nuget:id": "Soenneker.Managers.Runners",
+      "nuget:version": "11.0.2827"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.07/dotnetefcoremcp.server.1.0.4-preview.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "806b201c-c1aa-409f-a821-146cfed12599",
+      "commitTimeStamp": "2026-12-10T14:12:07.6697313Z",
+      "nuget:id": "DotnetEfCoreMcp.Server",
+      "nuget:version": "1.0.4-preview"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.07/soenneker.openai.httpclients.11.0.214.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "806b201c-c1aa-409f-a821-146cfed12599",
+      "commitTimeStamp": "2026-12-10T14:12:07.6697313Z",
+      "nuget:id": "Soenneker.OpenAI.HttpClients",
+      "nuget:version": "11.0.214"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.07/soenneker.cohere.openapiclientutil.11.0.282.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "806b201c-c1aa-409f-a821-146cfed12599",
+      "commitTimeStamp": "2026-12-10T14:12:07.6697313Z",
+      "nuget:id": "Soenneker.Cohere.OpenApiClientUtil",
+      "nuget:version": "11.0.282"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.07/uno.winui.webview.x11.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "806b201c-c1aa-409f-a821-146cfed12599",
+      "commitTimeStamp": "2026-12-10T14:12:07.6697313Z",
+      "nuget:id": "Uno.WinUI.WebView.X11",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.07/soenneker.azure.utils.armclientutil.11.0.475.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "806b201c-c1aa-409f-a821-146cfed12599",
+      "commitTimeStamp": "2026-12-10T14:12:07.6697313Z",
+      "nuget:id": "Soenneker.Azure.Utils.ArmClientUtil",
+      "nuget:version": "11.0.475"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.07/soenneker.compression.xz.11.0.195.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "806b201c-c1aa-409f-a821-146cfed12599",
+      "commitTimeStamp": "2026-12-10T14:12:07.6697313Z",
+      "nuget:id": "Soenneker.Compression.XZ",
+      "nuget:version": "11.0.195"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.07/bbt.workflow.mcp.1.0.0-alpha.7.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "806b201c-c1aa-409f-a821-146cfed12599",
+      "commitTimeStamp": "2026-12-10T14:12:07.6697313Z",
+      "nuget:id": "BBT.Workflow.Mcp",
+      "nuget:version": "1.0.0-alpha.7"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.07/restyard.client.extensions.systemtextjson.5.0.0-ci.11.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "806b201c-c1aa-409f-a821-146cfed12599",
+      "commitTimeStamp": "2026-12-10T14:12:07.6697313Z",
+      "nuget:id": "RESTyard.Client.Extensions.SystemTextJson",
+      "nuget:version": "5.0.0-ci.11"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.07/diegoschagas.smartdependencies.linux-x64.0.2.4.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "806b201c-c1aa-409f-a821-146cfed12599",
+      "commitTimeStamp": "2026-12-10T14:12:07.6697313Z",
+      "nuget:id": "diegoschagas.SmartDependencies.linux-x64",
+      "nuget:version": "0.2.4"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.07/soenneker.zendesk.httpclients.11.0.141.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "806b201c-c1aa-409f-a821-146cfed12599",
+      "commitTimeStamp": "2026-12-10T14:12:07.6697313Z",
+      "nuget:id": "Soenneker.Zendesk.HttpClients",
+      "nuget:version": "11.0.141"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.12.07/restyard.client.5.0.0-ci.11.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "806b201c-c1aa-409f-a821-146cfed12599",
+      "commitTimeStamp": "2026-12-10T14:12:07.6697313Z",
+      "nuget:id": "RESTyard.Client",
+      "nuget:version": "5.0.0-ci.11"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.11.23/restyard.client.extensions.newtonsoftjson.5.0.0-ci.11.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4dedd51c-46df-42dd-8728-42349886f279",
+      "commitTimeStamp": "2026-12-10T14:11:23.0360825Z",
+      "nuget:id": "RESTyard.Client.Extensions.NewtonsoftJson",
+      "nuget:version": "5.0.0-ci.11"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.11.23/stingraydbmasking.usermanagement.2.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4dedd51c-46df-42dd-8728-42349886f279",
+      "commitTimeStamp": "2026-12-10T14:11:23.0360825Z",
+      "nuget:id": "StingrayDbMasking.UserManagement",
+      "nuget:version": "2.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.11.23/uno.winui.devserver.messaging.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4dedd51c-46df-42dd-8728-42349886f279",
+      "commitTimeStamp": "2026-12-10T14:11:23.0360825Z",
+      "nuget:id": "Uno.WinUI.DevServer.Messaging",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.11.23/stingraydbmasking.sqlserver.2.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4dedd51c-46df-42dd-8728-42349886f279",
+      "commitTimeStamp": "2026-12-10T14:11:23.0360825Z",
+      "nuget:id": "StingrayDbMasking.SqlServer",
+      "nuget:version": "2.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.11.23/hpd-auth.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4dedd51c-46df-42dd-8728-42349886f279",
+      "commitTimeStamp": "2026-12-10T14:11:23.0360825Z",
+      "nuget:id": "HPD-Auth",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.11.23/soenneker.sonarr.openapiclientutil.11.0.270.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4dedd51c-46df-42dd-8728-42349886f279",
+      "commitTimeStamp": "2026-12-10T14:11:23.0360825Z",
+      "nuget:id": "Soenneker.Sonarr.OpenApiClientUtil",
+      "nuget:version": "11.0.270"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.11.23/zonit.extensions.tenants.10.0.0-preview.28.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4dedd51c-46df-42dd-8728-42349886f279",
+      "commitTimeStamp": "2026-12-10T14:11:23.0360825Z",
+      "nuget:id": "Zonit.Extensions.Tenants",
+      "nuget:version": "10.0.0-preview.28"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.11.23/uno.winui.runtime.macos.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4dedd51c-46df-42dd-8728-42349886f279",
+      "commitTimeStamp": "2026-12-10T14:11:23.0360825Z",
+      "nuget:id": "Uno.WinUI.Runtime.MacOS",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.11.23/soenneker.replicate.httpclients.11.0.208.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4dedd51c-46df-42dd-8728-42349886f279",
+      "commitTimeStamp": "2026-12-10T14:11:23.0360825Z",
+      "nuget:id": "Soenneker.Replicate.HttpClients",
+      "nuget:version": "11.0.208"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.11.23/betterlyrics.sdk.1.2.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4dedd51c-46df-42dd-8728-42349886f279",
+      "commitTimeStamp": "2026-12-10T14:11:23.0360825Z",
+      "nuget:id": "BetterLyrics.Sdk",
+      "nuget:version": "1.2.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.11.23/soenneker.html.formatter.11.0.298.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4dedd51c-46df-42dd-8728-42349886f279",
+      "commitTimeStamp": "2026-12-10T14:11:23.0360825Z",
+      "nuget:id": "Soenneker.Html.Formatter",
+      "nuget:version": "11.0.298"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.10.39/uno.winui.runtime.wayland.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ef71eb7c-63e3-4ed6-ba79-2d59a04c0161",
+      "commitTimeStamp": "2026-12-10T14:10:39.3301928Z",
+      "nuget:id": "Uno.WinUI.Runtime.Wayland",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.10.39/uno.winui.mediaplayer.win32.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ef71eb7c-63e3-4ed6-ba79-2d59a04c0161",
+      "commitTimeStamp": "2026-12-10T14:10:39.3301928Z",
+      "nuget:id": "Uno.WinUI.MediaPlayer.Win32",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.10.39/soenneker.blazor.filepond.11.0.4212.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ef71eb7c-63e3-4ed6-ba79-2d59a04c0161",
+      "commitTimeStamp": "2026-12-10T14:10:39.3301928Z",
+      "nuget:id": "Soenneker.Blazor.FilePond",
+      "nuget:version": "11.0.4212"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.10.39/soenneker.blazor.utils.localstorage.11.0.246.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ef71eb7c-63e3-4ed6-ba79-2d59a04c0161",
+      "commitTimeStamp": "2026-12-10T14:10:39.3301928Z",
+      "nuget:id": "Soenneker.Blazor.Utils.LocalStorage",
+      "nuget:version": "11.0.246"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.10.39/soenneker.firmware.seapilot.11.0.112.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ef71eb7c-63e3-4ed6-ba79-2d59a04c0161",
+      "commitTimeStamp": "2026-12-10T14:10:39.3301928Z",
+      "nuget:id": "Soenneker.Firmware.SeaPilot",
+      "nuget:version": "11.0.112"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.10.39/soenneker.extensions.datetimeoffsets.suite.11.0.633.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ef71eb7c-63e3-4ed6-ba79-2d59a04c0161",
+      "commitTimeStamp": "2026-12-10T14:10:39.3301928Z",
+      "nuget:id": "Soenneker.Extensions.DateTimeOffsets.Suite",
+      "nuget:version": "11.0.633"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.10.39/soenneker.blob.service.11.0.2706.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ef71eb7c-63e3-4ed6-ba79-2d59a04c0161",
+      "commitTimeStamp": "2026-12-10T14:10:39.3301928Z",
+      "nuget:id": "Soenneker.Blob.Service",
+      "nuget:version": "11.0.2706"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.10.39/diegoschagas.smartdependencies.win-x64.0.2.4.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ef71eb7c-63e3-4ed6-ba79-2d59a04c0161",
+      "commitTimeStamp": "2026-12-10T14:10:39.3301928Z",
+      "nuget:id": "diegoschagas.SmartDependencies.win-x64",
+      "nuget:version": "0.2.4"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.51/uno.winui.runtime.x11.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "74d4fd7a-ca29-48ba-aeb6-9cc2b918c963",
+      "commitTimeStamp": "2026-12-10T14:09:51.7940484Z",
+      "nuget:id": "Uno.WinUI.Runtime.X11",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.51/toamaisutaa.passwordhashing.argon2.0.16.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "74d4fd7a-ca29-48ba-aeb6-9cc2b918c963",
+      "commitTimeStamp": "2026-12-10T14:09:51.7940484Z",
+      "nuget:id": "Toamaisutaa.PasswordHashing.Argon2",
+      "nuget:version": "0.16.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.51/uno.winui.composition.webgpu.init.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "74d4fd7a-ca29-48ba-aeb6-9cc2b918c963",
+      "commitTimeStamp": "2026-12-10T14:09:51.7940484Z",
+      "nuget:id": "Uno.WinUI.Composition.WebGpu.Init",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.51/qimerp.shared.common.4.12.0-install.4.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "74d4fd7a-ca29-48ba-aeb6-9cc2b918c963",
+      "commitTimeStamp": "2026-12-10T14:09:51.7940484Z",
+      "nuget:id": "QimErp.Shared.Common",
+      "nuget:version": "4.12.0-install.4"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.51/reignite.profiler.netfx.1.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "74d4fd7a-ca29-48ba-aeb6-9cc2b918c963",
+      "commitTimeStamp": "2026-12-10T14:09:51.7940484Z",
+      "nuget:id": "Reignite.Profiler.NetFx",
+      "nuget:version": "1.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.51/wod.sdk.beta.be.files.server.11.0.3-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "74d4fd7a-ca29-48ba-aeb6-9cc2b918c963",
+      "commitTimeStamp": "2026-12-10T14:09:51.7940484Z",
+      "nuget:id": "WoD.Sdk.Beta.Be.Files.Server",
+      "nuget:version": "11.0.3-beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.51/soenneker.bland.calls.11.0.1985.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "74d4fd7a-ca29-48ba-aeb6-9cc2b918c963",
+      "commitTimeStamp": "2026-12-10T14:09:51.7940484Z",
+      "nuget:id": "Soenneker.Bland.Calls",
+      "nuget:version": "11.0.1985"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.08/uno.winui.graphics3dwebgpu.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2ddcf57e-4762-4ef7-a98a-a5444d5a5bac",
+      "commitTimeStamp": "2026-12-10T14:09:08.0077508Z",
+      "nuget:id": "Uno.WinUI.Graphics3DWebGpu",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.08/uno.winui.svg.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2ddcf57e-4762-4ef7-a98a-a5444d5a5bac",
+      "commitTimeStamp": "2026-12-10T14:09:08.0077508Z",
+      "nuget:id": "Uno.WinUI.Svg",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.08/htmltoopenxml.4.4.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2ddcf57e-4762-4ef7-a98a-a5444d5a5bac",
+      "commitTimeStamp": "2026-12-10T14:09:08.0077508Z",
+      "nuget:id": "HtmlToOpenXml",
+      "nuget:version": "4.4.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.08/uno.winui.composition.webgpu.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2ddcf57e-4762-4ef7-a98a-a5444d5a5bac",
+      "commitTimeStamp": "2026-12-10T14:09:08.0077508Z",
+      "nuget:id": "Uno.WinUI.Composition.WebGpu",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.08/soenneker.twilio.openapiclientutil.11.0.272.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2ddcf57e-4762-4ef7-a98a-a5444d5a5bac",
+      "commitTimeStamp": "2026-12-10T14:09:08.0077508Z",
+      "nuget:id": "Soenneker.Twilio.OpenApiClientUtil",
+      "nuget:version": "11.0.272"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.08/itenterprise.maui.eusign.1.0.66.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2ddcf57e-4762-4ef7-a98a-a5444d5a5bac",
+      "commitTimeStamp": "2026-12-10T14:09:08.0077508Z",
+      "nuget:id": "ItEnterprise.Maui.EUSign",
+      "nuget:version": "1.0.66"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.08/wod.sdk.beta.be.files.client.11.0.3-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2ddcf57e-4762-4ef7-a98a-a5444d5a5bac",
+      "commitTimeStamp": "2026-12-10T14:09:08.0077508Z",
+      "nuget:id": "WoD.Sdk.Beta.Be.Files.Client",
+      "nuget:version": "11.0.3-beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.08/uno.winui.spellchecking.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2ddcf57e-4762-4ef7-a98a-a5444d5a5bac",
+      "commitTimeStamp": "2026-12-10T14:09:08.0077508Z",
+      "nuget:id": "Uno.WinUI.SpellChecking",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.08/uno.winui.mediaplayer.x11.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2ddcf57e-4762-4ef7-a98a-a5444d5a5bac",
+      "commitTimeStamp": "2026-12-10T14:09:08.0077508Z",
+      "nuget:id": "Uno.WinUI.MediaPlayer.X11",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.08/uno.sdk.private.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2ddcf57e-4762-4ef7-a98a-a5444d5a5bac",
+      "commitTimeStamp": "2026-12-10T14:09:08.0077508Z",
+      "nuget:id": "Uno.Sdk.Private",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.08/soenneker.utils.nuget.11.0.3070.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2ddcf57e-4762-4ef7-a98a-a5444d5a5bac",
+      "commitTimeStamp": "2026-12-10T14:09:08.0077508Z",
+      "nuget:id": "Soenneker.Utils.NuGet",
+      "nuget:version": "11.0.3070"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.08/toamaisutaa.entityframeworkcore.migrations.postgres.0.16.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2ddcf57e-4762-4ef7-a98a-a5444d5a5bac",
+      "commitTimeStamp": "2026-12-10T14:09:08.0077508Z",
+      "nuget:id": "Toamaisutaa.EntityFrameworkCore.Migrations.Postgres",
+      "nuget:version": "0.16.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.09.08/toamaisutaa.entityframeworkcore.migrations.mysql.0.16.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "2ddcf57e-4762-4ef7-a98a-a5444d5a5bac",
+      "commitTimeStamp": "2026-12-10T14:09:08.0077508Z",
+      "nuget:id": "Toamaisutaa.EntityFrameworkCore.Migrations.MySql",
+      "nuget:version": "0.16.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.08.24/soenneker.jellyfin.openapiclientutil.11.0.114.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "13afdd20-8e47-4530-9d6e-249ebdcaa1d3",
+      "commitTimeStamp": "2026-12-10T14:08:24.7417531Z",
+      "nuget:id": "Soenneker.Jellyfin.OpenApiClientUtil",
+      "nuget:version": "11.0.114"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.08.24/denohost.core.2.9.9.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "13afdd20-8e47-4530-9d6e-249ebdcaa1d3",
+      "commitTimeStamp": "2026-12-10T14:08:24.7417531Z",
+      "nuget:id": "DenoHost.Core",
+      "nuget:version": "2.9.9"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.08.24/uno.winui.mediaplayer.x11.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "13afdd20-8e47-4530-9d6e-249ebdcaa1d3",
+      "commitTimeStamp": "2026-12-10T14:08:24.7417531Z",
+      "nuget:id": "Uno.WinUI.MediaPlayer.X11",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.08.24/bbt.workflow.scripting.1.0.0-alpha.7.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "13afdd20-8e47-4530-9d6e-249ebdcaa1d3",
+      "commitTimeStamp": "2026-12-10T14:08:24.7417531Z",
+      "nuget:id": "BBT.Workflow.Scripting",
+      "nuget:version": "1.0.0-alpha.7"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.08.24/uno.foundation.logging.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "13afdd20-8e47-4530-9d6e-249ebdcaa1d3",
+      "commitTimeStamp": "2026-12-10T14:08:24.7417531Z",
+      "nuget:id": "Uno.Foundation.Logging",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.08.24/wod.sdk.beta.be.files.testing.11.0.3-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "13afdd20-8e47-4530-9d6e-249ebdcaa1d3",
+      "commitTimeStamp": "2026-12-10T14:08:24.7417531Z",
+      "nuget:id": "WoD.Sdk.Beta.Be.Files.Testing",
+      "nuget:version": "11.0.3-beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.08.24/architecturekit.0.41.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "13afdd20-8e47-4530-9d6e-249ebdcaa1d3",
+      "commitTimeStamp": "2026-12-10T14:08:24.7417531Z",
+      "nuget:id": "ArchitectureKit",
+      "nuget:version": "0.41.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.42/uno.winui.runtime.linux.framebuffer.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "90b454aa-cbec-4e1f-b29e-faa19a621a6c",
+      "commitTimeStamp": "2026-12-10T14:07:42.0664586Z",
+      "nuget:id": "Uno.WinUI.Runtime.Linux.FrameBuffer",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.42/wod.sdk.beta.be.files.abstractions.11.0.3-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "90b454aa-cbec-4e1f-b29e-faa19a621a6c",
+      "commitTimeStamp": "2026-12-10T14:07:42.0664586Z",
+      "nuget:id": "WoD.Sdk.Beta.Be.Files.Abstractions",
+      "nuget:version": "11.0.3-beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.42/uno.winui.msal.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "90b454aa-cbec-4e1f-b29e-faa19a621a6c",
+      "commitTimeStamp": "2026-12-10T14:07:42.0664586Z",
+      "nuget:id": "Uno.WinUI.MSAL",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.42/bbt.workflow.tasks.abstractions.1.0.0-alpha.7.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "90b454aa-cbec-4e1f-b29e-faa19a621a6c",
+      "commitTimeStamp": "2026-12-10T14:07:42.0664586Z",
+      "nuget:id": "BBT.Workflow.Tasks.Abstractions",
+      "nuget:version": "1.0.0-alpha.7"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.42/uno.winui.graphics2dsk.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "90b454aa-cbec-4e1f-b29e-faa19a621a6c",
+      "commitTimeStamp": "2026-12-10T14:07:42.0664586Z",
+      "nuget:id": "Uno.WinUI.Graphics2DSK",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.42/toamaisutaa.core.0.16.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "90b454aa-cbec-4e1f-b29e-faa19a621a6c",
+      "commitTimeStamp": "2026-12-10T14:07:42.0664586Z",
+      "nuget:id": "Toamaisutaa.Core",
+      "nuget:version": "0.16.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.00/bbt.workflow.events.contracts.1.0.0-alpha.7.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b151411d-c496-4423-8163-4f105f2a7ab1",
+      "commitTimeStamp": "2026-12-10T14:07:00.3515498Z",
+      "nuget:id": "BBT.Workflow.Events.Contracts",
+      "nuget:version": "1.0.0-alpha.7"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.00/datalium.strata.mcp.1.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b151411d-c496-4423-8163-4f105f2a7ab1",
+      "commitTimeStamp": "2026-12-10T14:07:00.3515498Z",
+      "nuget:id": "Datalium.Strata.Mcp",
+      "nuget:version": "1.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.00/universal.generativeai.inference.media.windows.1.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b151411d-c496-4423-8163-4f105f2a7ab1",
+      "commitTimeStamp": "2026-12-10T14:07:00.3515498Z",
+      "nuget:id": "Universal.GenerativeAI.Inference.Media.Windows",
+      "nuget:version": "1.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.00/soenneker.netlify.openapiclientutil.11.0.256.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b151411d-c496-4423-8163-4f105f2a7ab1",
+      "commitTimeStamp": "2026-12-10T14:07:00.3515498Z",
+      "nuget:id": "Soenneker.Netlify.OpenApiClientUtil",
+      "nuget:version": "11.0.256"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.00/soenneker.calcom.openapiclientutil.11.0.286.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b151411d-c496-4423-8163-4f105f2a7ab1",
+      "commitTimeStamp": "2026-12-10T14:07:00.3515498Z",
+      "nuget:id": "Soenneker.CalCom.OpenApiClientUtil",
+      "nuget:version": "11.0.286"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.00/cukedummy.testreleaseautomation.0.0.186-pre.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b151411d-c496-4423-8163-4f105f2a7ab1",
+      "commitTimeStamp": "2026-12-10T14:07:00.3515498Z",
+      "nuget:id": "CukeDummy.TestReleaseAutomation",
+      "nuget:version": "0.0.186-pre"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.00/hpd-graph.connectors.abstractions.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b151411d-c496-4423-8163-4f105f2a7ab1",
+      "commitTimeStamp": "2026-12-10T14:07:00.3515498Z",
+      "nuget:id": "HPD-Graph.Connectors.Abstractions",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.00/bbt.workflow.domain.1.0.0-alpha.7.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b151411d-c496-4423-8163-4f105f2a7ab1",
+      "commitTimeStamp": "2026-12-10T14:07:00.3515498Z",
+      "nuget:id": "BBT.Workflow.Domain",
+      "nuget:version": "1.0.0-alpha.7"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.00/soenneker.resend.clientutil.11.0.467.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b151411d-c496-4423-8163-4f105f2a7ab1",
+      "commitTimeStamp": "2026-12-10T14:07:00.3515498Z",
+      "nuget:id": "Soenneker.Resend.ClientUtil",
+      "nuget:version": "11.0.467"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.00/soenneker.utils.file.download.11.0.1915.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b151411d-c496-4423-8163-4f105f2a7ab1",
+      "commitTimeStamp": "2026-12-10T14:07:00.3515498Z",
+      "nuget:id": "Soenneker.Utils.File.Download",
+      "nuget:version": "11.0.1915"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.00/pizzalab.storage.bindings.0.1.0-alpha.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b151411d-c496-4423-8163-4f105f2a7ab1",
+      "commitTimeStamp": "2026-12-10T14:07:00.3515498Z",
+      "nuget:id": "PizzaLab.Storage.Bindings",
+      "nuget:version": "0.1.0-alpha.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.00/soenneker.openapi.merger.11.0.325.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b151411d-c496-4423-8163-4f105f2a7ab1",
+      "commitTimeStamp": "2026-12-10T14:07:00.3515498Z",
+      "nuget:id": "Soenneker.OpenApi.Merger",
+      "nuget:version": "11.0.325"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.00/toamaisutaa.abstractions.0.16.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b151411d-c496-4423-8163-4f105f2a7ab1",
+      "commitTimeStamp": "2026-12-10T14:07:00.3515498Z",
+      "nuget:id": "Toamaisutaa.Abstractions",
+      "nuget:version": "0.16.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.07.00/uno.winui.graphics3dgl.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b151411d-c496-4423-8163-4f105f2a7ab1",
+      "commitTimeStamp": "2026-12-10T14:07:00.3515498Z",
+      "nuget:id": "Uno.WinUI.Graphics3DGL",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.06.11/uno.winui.runtime.wayland.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "bb1c9026-3a44-4e77-bc5c-cb8a7c649a6f",
+      "commitTimeStamp": "2026-12-10T14:06:11.3955538Z",
+      "nuget:id": "Uno.WinUI.Runtime.Wayland",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.06.11/uno.ui.adapter.microsoft.extensions.logging.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "bb1c9026-3a44-4e77-bc5c-cb8a7c649a6f",
+      "commitTimeStamp": "2026-12-10T14:06:11.3955538Z",
+      "nuget:id": "Uno.UI.Adapter.Microsoft.Extensions.Logging",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.06.11/uno.winui.runtime.android.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "bb1c9026-3a44-4e77-bc5c-cb8a7c649a6f",
+      "commitTimeStamp": "2026-12-10T14:06:11.3955538Z",
+      "nuget:id": "Uno.WinUI.Runtime.Android",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.06.11/lestaly.ldap.0.110.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "bb1c9026-3a44-4e77-bc5c-cb8a7c649a6f",
+      "commitTimeStamp": "2026-12-10T14:06:11.3955538Z",
+      "nuget:id": "Lestaly.Ldap",
+      "nuget:version": "0.110.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.06.11/wod.sdk.beta.be.files.module.11.0.3-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "bb1c9026-3a44-4e77-bc5c-cb8a7c649a6f",
+      "commitTimeStamp": "2026-12-10T14:06:11.3955538Z",
+      "nuget:id": "WoD.Sdk.Beta.Be.Files.Module",
+      "nuget:version": "11.0.3-beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.06.11/uno.foundation.runtime.webassembly.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "bb1c9026-3a44-4e77-bc5c-cb8a7c649a6f",
+      "commitTimeStamp": "2026-12-10T14:06:11.3955538Z",
+      "nuget:id": "Uno.Foundation.Runtime.WebAssembly",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.05.24/soenneker.monday.graphqlclientutil.11.0.231.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a458f021-04ea-4f98-8c51-020359ec8a26",
+      "commitTimeStamp": "2026-12-10T14:05:24.6993951Z",
+      "nuget:id": "Soenneker.Monday.GraphQlClientUtil",
+      "nuget:version": "11.0.231"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.05.24/soenneker.instantly.clientutil.11.0.819.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a458f021-04ea-4f98-8c51-020359ec8a26",
+      "commitTimeStamp": "2026-12-10T14:05:24.6993951Z",
+      "nuget:id": "Soenneker.Instantly.ClientUtil",
+      "nuget:version": "11.0.819"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.05.24/uno.winui.runtime.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a458f021-04ea-4f98-8c51-020359ec8a26",
+      "commitTimeStamp": "2026-12-10T14:05:24.6993951Z",
+      "nuget:id": "Uno.WinUI.Runtime",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.05.24/uno.winui.composition.skia.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a458f021-04ea-4f98-8c51-020359ec8a26",
+      "commitTimeStamp": "2026-12-10T14:05:24.6993951Z",
+      "nuget:id": "Uno.WinUI.Composition.Skia",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.04.40/uno.winui.runtime.linux.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "bf43e920-c611-4764-a377-b6174a09098f",
+      "commitTimeStamp": "2026-12-10T14:04:40.5535147Z",
+      "nuget:id": "Uno.WinUI.Runtime.Linux",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.04.40/hpd-graph.connectors.aspnetcore.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "bf43e920-c611-4764-a377-b6174a09098f",
+      "commitTimeStamp": "2026-12-10T14:04:40.5535147Z",
+      "nuget:id": "HPD-Graph.Connectors.AspNetCore",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.04.40/toamaisutaa.openapi.0.16.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "bf43e920-c611-4764-a377-b6174a09098f",
+      "commitTimeStamp": "2026-12-10T14:04:40.5535147Z",
+      "nuget:id": "Toamaisutaa.OpenApi",
+      "nuget:version": "0.16.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.04.40/hpd-auth-infrastructure.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "bf43e920-c611-4764-a377-b6174a09098f",
+      "commitTimeStamp": "2026-12-10T14:04:40.5535147Z",
+      "nuget:id": "HPD-Auth-Infrastructure",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.04.40/toamaisutaa.aspnetcore.0.16.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "bf43e920-c611-4764-a377-b6174a09098f",
+      "commitTimeStamp": "2026-12-10T14:04:40.5535147Z",
+      "nuget:id": "Toamaisutaa.AspNetCore",
+      "nuget:version": "0.16.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.04.40/uno.winui.runtime.android.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "bf43e920-c611-4764-a377-b6174a09098f",
+      "commitTimeStamp": "2026-12-10T14:04:40.5535147Z",
+      "nuget:id": "Uno.WinUI.Runtime.Android",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/uno.winui.runtime.webassembly.browser.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "Uno.WinUI.Runtime.WebAssembly.Browser",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/soenneker.cosmos.database.11.0.2847.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "Soenneker.Cosmos.Database",
+      "nuget:version": "11.0.2847"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/hpd-auth-oauth.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "HPD-Auth-OAuth",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/uno.winui.foldable.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "Uno.WinUI.Foldable",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/uno.winui.composition.skia.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "Uno.WinUI.Composition.Skia",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/soenneker.webflow.openapiclientutil.11.0.159.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "Soenneker.Webflow.OpenApiClientUtil",
+      "nuget:version": "11.0.159"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/soenneker.playwrights.tests.unit.11.0.509.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "Soenneker.Playwrights.Tests.Unit",
+      "nuget:version": "11.0.509"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/hpd-graph.connectors.core.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "HPD-Graph.Connectors.Core",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/soenneker.utils.libphonenumber.timezonesmapper.11.0.200.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "Soenneker.Utils.Libphonenumber.TimeZonesMapper",
+      "nuget:version": "11.0.200"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/uno.winui.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "Uno.WinUI",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/qface.sdk.temporal.1.0.14-install.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "QFace.Sdk.Temporal",
+      "nuget:version": "1.0.14-install.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/soenneker.context7.httpclients.11.0.135.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "Soenneker.Context7.HttpClients",
+      "nuget:version": "11.0.135"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/uno.winui.runtime.x11.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "Uno.WinUI.Runtime.X11",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/hpd-graph.connectors.openapi.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "HPD-Graph.Connectors.OpenApi",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/uno.foundation.7.2.0-dev.118.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "Uno.Foundation",
+      "nuget:version": "7.2.0-dev.118"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/soenneker.bunny.httpclients.11.0.186.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "Soenneker.Bunny.HttpClients",
+      "nuget:version": "11.0.186"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.55/architecturekit.aspnetcore.0.41.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f175330-fc07-4126-b61d-1c1175568992",
+      "commitTimeStamp": "2026-12-10T14:03:55.7092936Z",
+      "nuget:id": "ArchitectureKit.AspNetCore",
+      "nuget:version": "0.41.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.10/soenneker.enums.countrytype.11.0.1047.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21f0e9f0-356b-48eb-a316-f99eba226993",
+      "commitTimeStamp": "2026-12-10T14:03:10.4615605Z",
+      "nuget:id": "Soenneker.Enums.CountryType",
+      "nuget:version": "11.0.1047"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.10/soenneker.servicebus.receptors.email.11.0.1140.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21f0e9f0-356b-48eb-a316-f99eba226993",
+      "commitTimeStamp": "2026-12-10T14:03:10.4615605Z",
+      "nuget:id": "Soenneker.ServiceBus.Receptors.Email",
+      "nuget:version": "11.0.1140"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.10/diegoschagas.smartdependencies.0.2.4.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21f0e9f0-356b-48eb-a316-f99eba226993",
+      "commitTimeStamp": "2026-12-10T14:03:10.4615605Z",
+      "nuget:id": "diegoschagas.SmartDependencies",
+      "nuget:version": "0.2.4"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.10/uno.sdk.private.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21f0e9f0-356b-48eb-a316-f99eba226993",
+      "commitTimeStamp": "2026-12-10T14:03:10.4615605Z",
+      "nuget:id": "Uno.Sdk.Private",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.10/hpd-auth-authorization.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21f0e9f0-356b-48eb-a316-f99eba226993",
+      "commitTimeStamp": "2026-12-10T14:03:10.4615605Z",
+      "nuget:id": "HPD-Auth-Authorization",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.10/soenneker.unified.openapiclientutil.11.0.357.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21f0e9f0-356b-48eb-a316-f99eba226993",
+      "commitTimeStamp": "2026-12-10T14:03:10.4615605Z",
+      "nuget:id": "Soenneker.Unified.OpenApiClientUtil",
+      "nuget:version": "11.0.357"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.10/soenneker.utils.httpclientcache.ssrf.11.0.151.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21f0e9f0-356b-48eb-a316-f99eba226993",
+      "commitTimeStamp": "2026-12-10T14:03:10.4615605Z",
+      "nuget:id": "Soenneker.Utils.HttpClientCache.Ssrf",
+      "nuget:version": "11.0.151"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.10/hpd-auth-authentication.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21f0e9f0-356b-48eb-a316-f99eba226993",
+      "commitTimeStamp": "2026-12-10T14:03:10.4615605Z",
+      "nuget:id": "HPD-Auth-Authentication",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.10/lestaly.general.0.151.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21f0e9f0-356b-48eb-a316-f99eba226993",
+      "commitTimeStamp": "2026-12-10T14:03:10.4615605Z",
+      "nuget:id": "Lestaly.General",
+      "nuget:version": "0.151.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.10/hpd-graph.base.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21f0e9f0-356b-48eb-a316-f99eba226993",
+      "commitTimeStamp": "2026-12-10T14:03:10.4615605Z",
+      "nuget:id": "HPD-Graph.Base",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.10/uno.winrt.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21f0e9f0-356b-48eb-a316-f99eba226993",
+      "commitTimeStamp": "2026-12-10T14:03:10.4615605Z",
+      "nuget:id": "Uno.WinRT",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.10/uno.winui.spellchecking.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21f0e9f0-356b-48eb-a316-f99eba226993",
+      "commitTimeStamp": "2026-12-10T14:03:10.4615605Z",
+      "nuget:id": "Uno.WinUI.SpellChecking",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.10/uno.foundation.runtime.webassembly.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21f0e9f0-356b-48eb-a316-f99eba226993",
+      "commitTimeStamp": "2026-12-10T14:03:10.4615605Z",
+      "nuget:id": "Uno.Foundation.Runtime.WebAssembly",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.03.10/hpd-graph.core.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21f0e9f0-356b-48eb-a316-f99eba226993",
+      "commitTimeStamp": "2026-12-10T14:03:10.4615605Z",
+      "nuget:id": "HPD-Graph.Core",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/hpd-auth-base.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "HPD-Auth-Base",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/uno.winui.devserver.messaging.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Uno.WinUI.DevServer.Messaging",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/eternet.ota.contracts.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Eternet.Ota.Contracts",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/soenneker.html.parser.11.0.1493.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Soenneker.Html.Parser",
+      "nuget:version": "11.0.1493"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/soenneker.google.searchconsole.11.0.94.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Soenneker.Google.SearchConsole",
+      "nuget:version": "11.0.94"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/soenneker.blazor.utils.clipboard.11.0.210.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Soenneker.Blazor.Utils.Clipboard",
+      "nuget:version": "11.0.210"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/soenneker.google.calendar.openapiclientutil.11.0.45.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Soenneker.Google.Calendar.OpenApiClientUtil",
+      "nuget:version": "11.0.45"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/rhino3dm.9.3.0-beta.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Rhino3dm",
+      "nuget:version": "9.3.0-beta.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/incursa.mcp.extensions.events.1.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Incursa.Mcp.Extensions.Events",
+      "nuget:version": "1.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/taiverns.worker.0.2.4.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Taiverns.Worker",
+      "nuget:version": "0.2.4"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/uno.devserver.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Uno.DevServer",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/incursa.mcp.extensions.events.aspnetcore.1.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Incursa.Mcp.Extensions.Events.AspNetCore",
+      "nuget:version": "1.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/soenneker.jira.httpclients.11.0.50.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Soenneker.Jira.HttpClients",
+      "nuget:version": "11.0.50"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/uno.winui.runtime.webassembly.browser.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Uno.WinUI.Runtime.WebAssembly.Browser",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/uno.winui.runtime.win32.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Uno.WinUI.Runtime.Win32",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/uno.winui.msal.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Uno.WinUI.MSAL",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/uno.winui.mediaplayer.win32.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Uno.WinUI.MediaPlayer.Win32",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/soenneker.vtracer.util.11.0.62.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Soenneker.Vtracer.Util",
+      "nuget:version": "11.0.62"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/uno.winui.googleplay.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Uno.WinUI.GooglePlay",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/soenneker.bland.suite.11.0.1514.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Soenneker.Bland.Suite",
+      "nuget:version": "11.0.1514"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/lestaly.0.151.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Lestaly",
+      "nuget:version": "0.151.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/uno.winui.runtime.linux.framebuffer.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Uno.WinUI.Runtime.Linux.FrameBuffer",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/uno.winui.graphics3dwebgpu.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Uno.WinUI.Graphics3DWebGpu",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.02.28/soenneker.keap.openapiclientutil.11.0.191.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "662e6b79-a28b-44fd-8f2a-354ce59cec33",
+      "commitTimeStamp": "2026-12-10T14:02:28.3820479Z",
+      "nuget:id": "Soenneker.Keap.OpenApiClientUtil",
+      "nuget:version": "11.0.191"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/uno.winui.xamlhost.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "Uno.WinUI.XamlHost",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/architecturekit.testing.0.41.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "ArchitectureKit.Testing",
+      "nuget:version": "0.41.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/pizzalab.oauth.pkce.0.1.0-alpha.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "PizzaLab.OAuth.Pkce",
+      "nuget:version": "0.1.0-alpha.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/hpd-auth-twofactor.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "HPD-Auth-TwoFactor",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/hpd-auth-audit.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "HPD-Auth-Audit",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/uno.winui.graphics2dsk.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "Uno.WinUI.Graphics2DSK",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/hpd-graph.abstractions.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "HPD-Graph.Abstractions",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/uno.winui.runtime.appleuikit.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "Uno.WinUI.Runtime.AppleUIKit",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/hpd-graph.sourcegenerator.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "HPD-Graph.SourceGenerator",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/uniphar.servicebus.extensions.3.3.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "Uniphar.ServiceBus.Extensions",
+      "nuget:version": "3.3.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/hpd-auth-admin.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "HPD-Auth-Admin",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/soenneker.google.datamanager.client.11.0.95.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "Soenneker.Google.DataManager.Client",
+      "nuget:version": "11.0.95"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/uno.ui.adapter.microsoft.extensions.logging.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "Uno.UI.Adapter.Microsoft.Extensions.Logging",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/uno.winui.runtime.headless.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "Uno.WinUI.Runtime.Headless",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.01.41/hpd-graph.connectors.sourcegenerator.0.9.8.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "888f06b9-ac82-4b9e-8f49-b5b748c5809f",
+      "commitTimeStamp": "2026-12-10T14:01:41.1265918Z",
+      "nuget:id": "HPD-Graph.Connectors.SourceGenerator",
+      "nuget:version": "0.9.8"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.00.44/uno.winui.runtime.macos.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d53daa3d-c9e8-45f9-8e85-998a6ad34a74",
+      "commitTimeStamp": "2026-12-10T14:00:44.7376617Z",
+      "nuget:id": "Uno.WinUI.Runtime.MacOS",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.00.44/uno.winui.runtime.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d53daa3d-c9e8-45f9-8e85-998a6ad34a74",
+      "commitTimeStamp": "2026-12-10T14:00:44.7376617Z",
+      "nuget:id": "Uno.WinUI.Runtime",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.00.44/uno.winui.webview.x11.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d53daa3d-c9e8-45f9-8e85-998a6ad34a74",
+      "commitTimeStamp": "2026-12-10T14:00:44.7376617Z",
+      "nuget:id": "Uno.WinUI.WebView.X11",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.00.44/universal.generativeai.tokenization.1.0.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d53daa3d-c9e8-45f9-8e85-998a6ad34a74",
+      "commitTimeStamp": "2026-12-10T14:00:44.7376617Z",
+      "nuget:id": "Universal.GenerativeAI.Tokenization",
+      "nuget:version": "1.0.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.00.44/soenneker.node.util.11.0.471.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d53daa3d-c9e8-45f9-8e85-998a6ad34a74",
+      "commitTimeStamp": "2026-12-10T14:00:44.7376617Z",
+      "nuget:id": "Soenneker.Node.Util",
+      "nuget:version": "11.0.471"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.14.00.44/pizzalab.storage.0.1.0-alpha.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d53daa3d-c9e8-45f9-8e85-998a6ad34a74",
+      "commitTimeStamp": "2026-12-10T14:00:44.7376617Z",
+      "nuget:id": "PizzaLab.Storage",
+      "nuget:version": "0.1.0-alpha.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.56/pizzalab.storage.contracts.0.1.0-alpha.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b823ff2a-82d5-42f6-8a1a-8570c4a1d8d0",
+      "commitTimeStamp": "2026-12-10T13:59:56.9396118Z",
+      "nuget:id": "PizzaLab.Storage.Contracts",
+      "nuget:version": "0.1.0-alpha.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.56/coregame.sharedmeta.auth.steam.0.54.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b823ff2a-82d5-42f6-8a1a-8570c4a1d8d0",
+      "commitTimeStamp": "2026-12-10T13:59:56.9396118Z",
+      "nuget:id": "CoreGame.SharedMeta.Auth.Steam",
+      "nuget:version": "0.54.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.56/incursa.openai.mcp.extensions.1.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b823ff2a-82d5-42f6-8a1a-8570c4a1d8d0",
+      "commitTimeStamp": "2026-12-10T13:59:56.9396118Z",
+      "nuget:id": "Incursa.OpenAI.Mcp.Extensions",
+      "nuget:version": "1.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.56/dtpipe.adapters.shared.1.23.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b823ff2a-82d5-42f6-8a1a-8570c4a1d8d0",
+      "commitTimeStamp": "2026-12-10T13:59:56.9396118Z",
+      "nuget:id": "DtPipe.Adapters.Shared",
+      "nuget:version": "1.23.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.56/uno.winui.svg.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b823ff2a-82d5-42f6-8a1a-8570c4a1d8d0",
+      "commitTimeStamp": "2026-12-10T13:59:56.9396118Z",
+      "nuget:id": "Uno.WinUI.Svg",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.56/soenneker.redis.workqueue.11.0.215.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b823ff2a-82d5-42f6-8a1a-8570c4a1d8d0",
+      "commitTimeStamp": "2026-12-10T13:59:56.9396118Z",
+      "nuget:id": "Soenneker.Redis.WorkQueue",
+      "nuget:version": "11.0.215"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.56/pizzalab.oauth.0.1.0-alpha.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b823ff2a-82d5-42f6-8a1a-8570c4a1d8d0",
+      "commitTimeStamp": "2026-12-10T13:59:56.9396118Z",
+      "nuget:id": "PizzaLab.OAuth",
+      "nuget:version": "0.1.0-alpha.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.11/pizzalab.abstractions.host.0.1.0-alpha.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a768dd9d-655b-458a-a377-0eef4289656f",
+      "commitTimeStamp": "2026-12-10T13:59:11.8730773Z",
+      "nuget:id": "PizzaLab.Abstractions.Host",
+      "nuget:version": "0.1.0-alpha.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.11/pdfgen.net.1.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a768dd9d-655b-458a-a377-0eef4289656f",
+      "commitTimeStamp": "2026-12-10T13:59:11.8730773Z",
+      "nuget:id": "PdfGen.Net",
+      "nuget:version": "1.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.11/uno.winui.graphics3dgl.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a768dd9d-655b-458a-a377-0eef4289656f",
+      "commitTimeStamp": "2026-12-10T13:59:11.8730773Z",
+      "nuget:id": "Uno.WinUI.Graphics3DGL",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.11/soenneker.blazor.c15t.11.0.230.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a768dd9d-655b-458a-a377-0eef4289656f",
+      "commitTimeStamp": "2026-12-10T13:59:11.8730773Z",
+      "nuget:id": "Soenneker.Blazor.C15t",
+      "nuget:version": "11.0.230"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.11/uno.winui.foldable.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a768dd9d-655b-458a-a377-0eef4289656f",
+      "commitTimeStamp": "2026-12-10T13:59:11.8730773Z",
+      "nuget:id": "Uno.WinUI.Foldable",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.11/wexflow.10.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a768dd9d-655b-458a-a377-0eef4289656f",
+      "commitTimeStamp": "2026-12-10T13:59:11.8730773Z",
+      "nuget:id": "Wexflow",
+      "nuget:version": "10.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.11/openfin.cloudinterop.1.0.0-alpha.8db85b2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a768dd9d-655b-458a-a377-0eef4289656f",
+      "commitTimeStamp": "2026-12-10T13:59:11.8730773Z",
+      "nuget:id": "OpenFin.CloudInterop",
+      "nuget:version": "1.0.0-alpha.8db85b2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.11/martletui.0.2.0-preview.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a768dd9d-655b-458a-a377-0eef4289656f",
+      "commitTimeStamp": "2026-12-10T13:59:11.8730773Z",
+      "nuget:id": "MartletUI",
+      "nuget:version": "0.2.0-preview.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.59.11/dtpipe.arrow.serialization.1.23.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a768dd9d-655b-458a-a377-0eef4289656f",
+      "commitTimeStamp": "2026-12-10T13:59:11.8730773Z",
+      "nuget:id": "DtPipe.Arrow.Serialization",
+      "nuget:version": "1.23.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.58.24/distaff.host.browser.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b9399107-205a-4cb8-ae90-f4ef9e26a33f",
+      "commitTimeStamp": "2026-12-10T13:58:24.7129796Z",
+      "nuget:id": "Distaff.Host.Browser",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.58.24/taiverns.client.0.2.4.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b9399107-205a-4cb8-ae90-f4ef9e26a33f",
+      "commitTimeStamp": "2026-12-10T13:58:24.7129796Z",
+      "nuget:id": "Taiverns.Client",
+      "nuget:version": "0.2.4"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.58.24/dtpipe.arrow.ado.1.23.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b9399107-205a-4cb8-ae90-f4ef9e26a33f",
+      "commitTimeStamp": "2026-12-10T13:58:24.7129796Z",
+      "nuget:id": "DtPipe.Arrow.Ado",
+      "nuget:version": "1.23.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.58.24/ekom.ai.u17.1.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b9399107-205a-4cb8-ae90-f4ef9e26a33f",
+      "commitTimeStamp": "2026-12-10T13:58:24.7129796Z",
+      "nuget:id": "Ekom.AI.U17",
+      "nuget:version": "1.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.58.24/plugin.maui.spine.avatar.tool.0.261210.1932.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b9399107-205a-4cb8-ae90-f4ef9e26a33f",
+      "commitTimeStamp": "2026-12-10T13:58:24.7129796Z",
+      "nuget:id": "Plugin.Maui.Spine.Avatar.Tool",
+      "nuget:version": "0.261210.1932"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.58.24/soenneker.dnsimple.suite.11.0.2036.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b9399107-205a-4cb8-ae90-f4ef9e26a33f",
+      "commitTimeStamp": "2026-12-10T13:58:24.7129796Z",
+      "nuget:id": "Soenneker.DNSimple.Suite",
+      "nuget:version": "11.0.2036"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.58.24/cg.infrastructure.authorization.3.11.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b9399107-205a-4cb8-ae90-f4ef9e26a33f",
+      "commitTimeStamp": "2026-12-10T13:58:24.7129796Z",
+      "nuget:id": "CG.Infrastructure.Authorization",
+      "nuget:version": "3.11.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.58.24/kinetq.liquidpages.aspnetcore.static.0.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b9399107-205a-4cb8-ae90-f4ef9e26a33f",
+      "commitTimeStamp": "2026-12-10T13:58:24.7129796Z",
+      "nuget:id": "Kinetq.LiquidPages.AspNetCore.Static",
+      "nuget:version": "0.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.58.24/distaff.audio.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b9399107-205a-4cb8-ae90-f4ef9e26a33f",
+      "commitTimeStamp": "2026-12-10T13:58:24.7129796Z",
+      "nuget:id": "Distaff.Audio",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.58.24/credfeto.dotnet.repo.formatter.linux-x64.1.5.51.4721-https-clone-ext.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b9399107-205a-4cb8-ae90-f4ef9e26a33f",
+      "commitTimeStamp": "2026-12-10T13:58:24.7129796Z",
+      "nuget:id": "Credfeto.DotNet.Repo.Formatter.linux-x64",
+      "nuget:version": "1.5.51.4721-https-clone-ext"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.57.38/pizzalab.abstractions.0.1.0-alpha.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "680cd2ce-1633-4d48-81b9-71597c285759",
+      "commitTimeStamp": "2026-12-10T13:57:38.1640856Z",
+      "nuget:id": "PizzaLab.Abstractions",
+      "nuget:version": "0.1.0-alpha.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.57.38/soenneker.devto.httpclients.11.0.73.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "680cd2ce-1633-4d48-81b9-71597c285759",
+      "commitTimeStamp": "2026-12-10T13:57:38.1640856Z",
+      "nuget:id": "Soenneker.Devto.HttpClients",
+      "nuget:version": "11.0.73"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.57.38/uno.winui.composition.webgpu.init.7.2.0-dev.117.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "680cd2ce-1633-4d48-81b9-71597c285759",
+      "commitTimeStamp": "2026-12-10T13:57:38.1640856Z",
+      "nuget:id": "Uno.WinUI.Composition.WebGpu.Init",
+      "nuget:version": "7.2.0-dev.117"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.57.38/heron.mudcalendar.4.1.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "680cd2ce-1633-4d48-81b9-71597c285759",
+      "commitTimeStamp": "2026-12-10T13:57:38.1640856Z",
+      "nuget:id": "Heron.MudCalendar",
+      "nuget:version": "4.1.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.57.38/universal.generativeai.tokenization.gguf.1.0.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "680cd2ce-1633-4d48-81b9-71597c285759",
+      "commitTimeStamp": "2026-12-10T13:57:38.1640856Z",
+      "nuget:id": "Universal.GenerativeAI.Tokenization.Gguf",
+      "nuget:version": "1.0.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.57.38/soenneker.extensions.datetimeoffsets.hours.11.0.203.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "680cd2ce-1633-4d48-81b9-71597c285759",
+      "commitTimeStamp": "2026-12-10T13:57:38.1640856Z",
+      "nuget:id": "Soenneker.Extensions.DateTimeOffsets.Hours",
+      "nuget:version": "11.0.203"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.57.38/soenneker.close.openapiclientutil.11.0.225.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "680cd2ce-1633-4d48-81b9-71597c285759",
+      "commitTimeStamp": "2026-12-10T13:57:38.1640856Z",
+      "nuget:id": "Soenneker.Close.OpenApiClientUtil",
+      "nuget:version": "11.0.225"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.57.38/universal.generativeai.inference.1.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "680cd2ce-1633-4d48-81b9-71597c285759",
+      "commitTimeStamp": "2026-12-10T13:57:38.1640856Z",
+      "nuget:id": "Universal.GenerativeAI.Inference",
+      "nuget:version": "1.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.57.38/wayfinder.engine.mcp.0.32.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "680cd2ce-1633-4d48-81b9-71597c285759",
+      "commitTimeStamp": "2026-12-10T13:57:38.1640856Z",
+      "nuget:id": "Wayfinder.Engine.Mcp",
+      "nuget:version": "0.32.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.57.38/martletui.core.0.2.0-preview.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "680cd2ce-1633-4d48-81b9-71597c285759",
+      "commitTimeStamp": "2026-12-10T13:57:38.1640856Z",
+      "nuget:id": "MartletUI.Core",
+      "nuget:version": "0.2.0-preview.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.56.49/distaff.scumm.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "66d3bc80-3122-4959-abfd-3b12215f2c1e",
+      "commitTimeStamp": "2026-12-10T13:56:49.5537736Z",
+      "nuget:id": "Distaff.Scumm",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.56.49/saci.0.282.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "66d3bc80-3122-4959-abfd-3b12215f2c1e",
+      "commitTimeStamp": "2026-12-10T13:56:49.5537736Z",
+      "nuget:id": "Saci",
+      "nuget:version": "0.282.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.56.49/pizzalab.storage.http.0.1.0-alpha.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "66d3bc80-3122-4959-abfd-3b12215f2c1e",
+      "commitTimeStamp": "2026-12-10T13:56:49.5537736Z",
+      "nuget:id": "PizzaLab.Storage.Http",
+      "nuget:version": "0.1.0-alpha.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.56.49/pizzalab.storage.webdav.0.1.0-alpha.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "66d3bc80-3122-4959-abfd-3b12215f2c1e",
+      "commitTimeStamp": "2026-12-10T13:56:49.5537736Z",
+      "nuget:id": "PizzaLab.Storage.WebDav",
+      "nuget:version": "0.1.0-alpha.1"
+    },
     {
       "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.10.13.56.08/soenneker.reddit.ads.httpclients.11.0.77.json",
       "@type": "nuget:PackageDetails",
